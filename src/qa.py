@@ -6,7 +6,7 @@ from src.vectorstore import search
 load_dotenv()
 genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 
-MODEL_NAME = "gemini-2.5-flash"  # update if "model not found"
+MODEL_NAME = "gemini-3.5-flash-lite"  # update if "model not found"
 llm = genai.GenerativeModel(MODEL_NAME)
 
 
